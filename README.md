@@ -21,11 +21,11 @@
 <summary>Numbers, minus the graphics</summary>
 
 <!-- STATS:START -->
-Updated **2026-12-01** · **42 public repositories** · **7 primary languages**.
+Updated **2026-12-03** · **43 public repositories** · **7 primary languages**.
 
 | Primary language | Repositories |
 | :--- | ---: |
-| Python | 16 |
+| Python | 17 |
 | TypeScript | 13 |
 | Dart | 4 |
 | Vue | 3 |

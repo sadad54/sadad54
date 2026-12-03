@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "repositories": [
     {
       "name": "agentic-planner",
@@ -220,6 +220,15 @@
     {
       "name": "nexus-inbox-final",
       "language": "Vue",
+      "fork": false,
+      "private": false,
+      "owner": {
+        "login": "sadad54"
+      }
+    },
+    {
+      "name": "product-catalog-agent",
+      "language": "Python",
       "fork": false,
       "private": false,
       "owner": {
