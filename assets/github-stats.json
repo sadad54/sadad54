@@ -1,19 +1,10 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "repositories": [
     {
       "name": "agentic-planner",
       "language": "Python",
       "fork": false,
-      "private": false,
-      "owner": {
-        "login": "sadad54"
-      }
-    },
-    {
-      "name": "ai-job-search",
-      "language": "Python",
-      "fork": true,
       "private": false,
       "owner": {
         "login": "sadad54"
