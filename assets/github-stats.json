@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "repositories": [
     {
       "name": "agentic-planner",
@@ -138,6 +138,15 @@
     },
     {
       "name": "interviewpilot",
+      "language": "Python",
+      "fork": false,
+      "private": false,
+      "owner": {
+        "login": "sadad54"
+      }
+    },
+    {
+      "name": "invoice-document-intelligence",
       "language": "Python",
       "fork": false,
       "private": false,
